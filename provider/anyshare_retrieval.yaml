@@ -1,0 +1,61 @@
+identity:
+  author: "aishu"
+  name: "anyshare_retrieval"
+  label:
+    en_US: "anyshare_retrieval"
+    zh_Hans: "anyshare_retrieval"
+    pt_BR: "anyshare_retrieval"
+    ja_JP: "anyshare_retrieval"
+  description:
+    en_US: "retieval slices from anyshare by username and password"
+    zh_Hans: "retieval slices from anyshare by username and password"
+    pt_BR: "retieval slices from anyshare by username and password"
+    ja_JP: "retieval slices from anyshare by username and password"
+  icon: "icon.svg"
+
+credentials:
+  base_url:
+    type: string
+    required: true
+    label:
+      en_US: BASE URL
+      zh_Hans: BASE URL 
+    human_description:
+      en_US: anyshare url.
+      zh_Hans: anyshare 访问地址.
+  username:
+    type: string
+    required: true
+    label:
+      en_US: Username
+      zh_Hans: 用户名
+    human_description:
+      en_US: Username for anyshare.
+      zh_Hans: anyshare 用户名.
+  password:
+    type: string
+    required: true      
+    label:
+      en_US: Password
+      zh_Hans: 密码
+    human_description:
+      en_US: Password for anyshare.
+      zh_Hans: anyshare 密码.
+    
+
+tool_schema:
+  query:
+    type: string
+    required: true
+    label:
+      en_US: query 
+      zh_Hans: query
+    human_description:
+      en_US: query .
+      zh_Hans: query 
+
+tools:
+  - tools/anyshare_retrieval.yaml
+extra:
+  python:
+    source: provider/anyshare_retrieval.py

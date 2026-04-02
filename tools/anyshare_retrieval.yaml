@@ -1,0 +1,71 @@
+identity:
+  name: "anyshare_retrieval"
+  author: "aishu"
+  label:
+    en_US: "anyshare_retrieval"
+    zh_Hans: "anyshare_retrieval"
+    pt_BR: "anyshare_retrieval"
+    ja_JP: "anyshare_retrieval"
+description:
+  human:
+    en_US: "retieval slices from anyshare by username and password"
+    zh_Hans: "retieval slices from anyshare by username and password"
+    pt_BR: "retieval slices from anyshare by username and password"
+    ja_JP: "retieval slices from anyshare by username and password"
+  llm: "retieval slices from anyshare by username and password"
+parameters:
+  - name: query
+    type: string
+    required: true
+    label:
+      en_US: Query string
+      zh_Hans: 查询语句
+      pt_BR: Query string
+      ja_JP: クエリ文字列
+    human_description:
+      en_US: "retieval slices from anyshare by username and password"
+      zh_Hans: "retieval slices from anyshare by username and password"
+      pt_BR: "retieval slices from anyshare by username and password"
+      ja_JP: "retieval slices from anyshare by username and password"
+    llm_description: "retieval slices from anyshare by username and password"
+    form: llm
+
+  - name: base_url 
+    type: string 
+    required: true
+    label: 
+      en_US: 基础 url
+      zh_Hans: 基础 url
+    human_description:
+      en_US: 基础 url
+      zh_Hans: 基础 url
+    llm_description: "retieval slices from anyshare by username and password"
+    form: llm
+
+  - name: username
+    type: string 
+    required: true
+    label:
+        en_US: id
+        zh_Hans: id
+    human_description:
+      en_US: username
+      zh_Hans: username
+    llm_description: "username"
+    form: llm
+
+  - name: password
+    type: string 
+    required: true
+    label:
+        en_US: password
+        zh_Hans: password
+    human_description:
+      en_US: password
+      zh_Hans: password
+    llm_description: "password"
+    form: llm
+
+extra:
+  python:
+    source: tools/anyshare_retrieval.py
