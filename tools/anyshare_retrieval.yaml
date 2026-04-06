@@ -4,14 +4,10 @@ identity:
   label:
     en_US: "anyshare_retrieval"
     zh_Hans: "anyshare_retrieval"
-    pt_BR: "anyshare_retrieval"
-    ja_JP: "anyshare_retrieval"
 description:
   human:
     en_US: "retieval slices from anyshare by username and password"
     zh_Hans: "retieval slices from anyshare by username and password"
-    pt_BR: "retieval slices from anyshare by username and password"
-    ja_JP: "retieval slices from anyshare by username and password"
   llm: "retieval slices from anyshare by username and password"
 parameters:
   - name: query
@@ -20,29 +16,21 @@ parameters:
     label:
       en_US: Query string
       zh_Hans: 查询语句
-      pt_BR: Query string
-      ja_JP: クエリ文字列
     human_description:
       en_US: "query to retieval slices from anyshare"
       zh_Hans: "查询语句，用于从 anyshare 中检索切片"
-      pt_BR: "query to retieval slices from anyshare"
-      ja_JP: "query to retieval slices from anyshare"
     llm_description: "query to retieval slices from anyshare"
     form: llm
 
   - name: limit
-    type: string
+    type: number
     required: true
     label:
       en_US: Limit
       zh_Hans: 限制
-      pt_BR: Limit
-      ja_JP: 制限
     human_description:
       en_US: "retieval slices size limit  from anyshare"
       zh_Hans: "从 anyshare 中检索切片的数量限制"
-      pt_BR: "retieval slices size limit  from anyshare"
-      ja_JP: "retieval slices size limit  from anyshare"
     llm_description: "retieval slices size limit  from anyshare"
     form: llm
 
@@ -52,13 +40,9 @@ parameters:
     label:
       en_US: Output Type
       zh_Hans: 输出类型
-      pt_BR: Output Type
-      ja_JP: 出力タイプ
     human_description:
       en_US: "slice type for retieval from anyshare, such as doc,wiki,faq"
       zh_Hans: "从 anyshare 中检索的切片类型，例如 doc、wiki、faq"
-      pt_BR: "slice type for retieval from anyshare, such as doc,wiki
-      ja_JP: "slice type for retieval from anyshare, such as doc,wiki,faq"
     llm_description: "slice type for retieval from anyshare, such as doc,wiki,faq"
     form: llm
 

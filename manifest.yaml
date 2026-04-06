@@ -1,10 +1,10 @@
 version: 0.0.1
 type: plugin
 author: aishu
-name: anyshare_retrieval_1
+name: anyshare_retrieval
 label:
-  en_US: anyshare_retrieval_1
-  ja_JP: anyshare_retrieval_1
+  en_US: anyshare_retrieval
+  ja_JP: anyshare_retrieval
   zh_Hans: anyshare_retrieval
   pt_BR: anyshare_retrieval
 description:
